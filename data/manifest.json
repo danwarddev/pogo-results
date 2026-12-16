@@ -9,11 +9,11 @@
           "device_label": "agentayers-2026-09-21-1",
           "scanned_at": "2026-09-21T18:58:03.555181+00:00",
           "stats": {
-            "have": 763,
-            "need": 239,
+            "have": 764,
+            "need": 238,
             "needs_review": 10,
             "total": 1002,
-            "corrected": 251
+            "corrected": 252
           }
         }
       }
@@ -26,11 +26,11 @@
           "device_label": "halieatus-2026-09-19",
           "scanned_at": "2026-09-19T23:38:58.478050+00:00",
           "stats": {
-            "have": 700,
-            "need": 302,
+            "have": 701,
+            "need": 301,
             "needs_review": 14,
             "total": 1002,
-            "corrected": 231
+            "corrected": 232
           }
         }
       }
